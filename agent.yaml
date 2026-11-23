@@ -1,5 +1,5 @@
 gitagent_version: 3
-id: 6b03221f9849bb3d053859e3
+id: 6b048a277de30c61f5970ea1
 name: 'Manager Agent '
 description: ''
 model:
@@ -27,19 +27,19 @@ response_format:
 max_iterations: 25
 tool_usage_description: ''
 llm_credential_id: lyzr_openai
-additional_model_params: null
+additional_model_params: {}
 store_messages: true
 file_output: false
 disable_artifacts: false
-a2a_tools: []
+a2a_tools: null
 voice_config: null
 image_output_config: null
 proxy_config: null
-skills_catalog: []
-mcp_resources: []
-mcp_prompts: []
+skills_catalog: null
+mcp_resources: null
+mcp_prompts: null
 a2a_card: null
-custom_tags: []
+custom_tags: null
 custom_metadata: null
 llm_region: null
 auto_routing: null

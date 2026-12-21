@@ -1,5 +1,5 @@
 gitagent_version: 3
-id: 6b048a277de30c61f5970ea1
+id: 6b297f68691b3d127ee6289f
 name: 'Manager Agent '
 description: ''
 model:
@@ -18,28 +18,25 @@ features:
         cross_session: false
 tools: []
 tool_configs: []
-managed_agents:
-- id: 6b0322ba9849bb3d053859e7
-  name: 'My AI '
-  usage_description: use this agent for grammar correction
+managed_agents: []
 response_format:
   type: text
 max_iterations: 25
 tool_usage_description: ''
 llm_credential_id: lyzr_openai
-additional_model_params: {}
+additional_model_params: null
 store_messages: true
 file_output: false
 disable_artifacts: false
-a2a_tools: null
+a2a_tools: []
 voice_config: null
 image_output_config: null
 proxy_config: null
-skills_catalog: null
-mcp_resources: null
-mcp_prompts: null
+skills_catalog: []
+mcp_resources: []
+mcp_prompts: []
 a2a_card: null
-custom_tags: null
+custom_tags: []
 custom_metadata: null
 llm_region: null
 auto_routing: null

@@ -11,8 +11,8 @@ features:
 - type: CONTEXT
   priority: 0
   config:
-    context_id: 6aff53f10603cddd45a86002
-    context_name: Manager
+    context_id: 6b298a3d36c41b4a8482bd94
+    context_name: manager 2
 tools: []
 tool_configs: []
 managed_agents: []

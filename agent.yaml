@@ -16,6 +16,16 @@ features:
       provider_type: cognis
       params:
         cross_session: false
+- type: CONTEXT
+  priority: 0
+  config:
+    context_id: 6aff55d1b3cabab1cfcea010
+    context_name: Bikash_info
+- type: CONTEXT
+  priority: 0
+  config:
+    context_id: 6aff53f10603cddd45a86002
+    context_name: Manager
 tools: []
 tool_configs: []
 managed_agents: []

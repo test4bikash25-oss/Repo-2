@@ -1,5 +1,5 @@
 gitagent_version: 3
-id: 6b297f68691b3d127ee6289f
+id: 6b2a908e8188188e84ec3b6b
 name: 'Manager Agent '
 description: ''
 model:
@@ -15,7 +15,13 @@ features:
     context_name: manager 2
 tools: []
 tool_configs: []
-managed_agents: []
+managed_agents:
+- id: 6b2bac3fce3fd5ce12079481
+  name: Test
+  usage_description: use for general query
+- id: 6b2a90ff5cc0b1686ac3d805
+  name: Tweet Agent
+  usage_description: use this agent for write tweet
 response_format:
   type: text
 max_iterations: 25
@@ -36,5 +42,31 @@ a2a_card: null
 custom_tags: []
 custom_metadata: null
 llm_region: null
-auto_routing: null
+auto_routing:
+  enabled: false
+  classifier_type: jev
+  tiers:
+    SIMPLE:
+      provider_id: openai
+      model: gpt-5.6-luna
+      credential_id: lyzr_openai
+    MEDIUM:
+      provider_id: anthropic
+      model: anthropic/claude-sonnet-5
+      credential_id: lyzr_anthropic
+    COMPLEX:
+      provider_id: openai
+      model: gpt-5.6-sol
+      credential_id: lyzr_openai
+    REASONING:
+      provider_id: anthropic
+      model: anthropic/claude-opus-5
+      credential_id: lyzr_anthropic
+  default_tier: MEDIUM
+  classifier:
+    provider_id: typesafe
+    model: jev-1.13.0
+    credential_id: lyzr_typesafe
+    timeout_ms: 750
+    confidence_threshold: 0.55
 jev_tool_shortlisting: false
